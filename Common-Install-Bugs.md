@@ -6,3 +6,6 @@
 
 ## Android Licenses
 to-do
+
+if it: Exits(1)
+You may need to delete you .pub_cache folder found in the flutter folder.
