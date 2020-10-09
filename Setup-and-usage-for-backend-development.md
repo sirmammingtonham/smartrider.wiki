@@ -11,5 +11,6 @@
 2. Run `firebase emulators:start --only functions` to start the emulator.
 3. Click on the Talend API chrome extension and paste the appropriate localhost URL from the emulator.
    - Example in the command prompt: `+  functions[helloWorld]: http function initialized (http://localhost:5001/smartrider-4e9e8/us-central1/helloWorld)`.
+   - If you want to just look at the raw JSON just open that localhost URL on a web browser.
 4. Click `Send` to send a request locally.
    - 200 means it worked; 500 means ERROR.
