@@ -4,6 +4,16 @@
 * The build folder does not seem to update when switching between branches. Delete the repo and reinstall to fix.
 * Remember to add the `google_services.json` again.
 
+
+> A failure occurred while executing com.android.build.gradle.internal.tasks.Workers$ActionFacade File 'com.android.builder.files.ZipCentralDirectory@6f58452a' was deleted, but previous version not found in cache
+
+1. Invalidate cache in android studio by going to configure -> SDK manager -> search for invalidate cache.
+2. Restart your machine.
+3. run flutter clean and run it again            
+Stackoverflow post for this issue: https://stackoverflow.com/questions/62760392/fluuter-failed-for-task-appmergedebugnativelibs-and-appmergedebugjavaresource
+
+
+
 ## Android Licenses
 to-do
 
