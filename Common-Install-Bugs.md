@@ -16,7 +16,7 @@ Stackoverflow post for this issue: https://stackoverflow.com/questions/62760392/
 operable program or batch file.
 * Only follow this guide if you've already installed firebase tools using npm.
 
-Simply add C:\users\yourusername\AppData\Roaming\npm
+Simply add C:\users\yourusername\AppData\Roaming\npm to your path.
 
 
 
