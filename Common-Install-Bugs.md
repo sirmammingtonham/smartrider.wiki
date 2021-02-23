@@ -12,7 +12,9 @@
 3. run flutter clean and run it again            
 Stackoverflow post for this issue: https://stackoverflow.com/questions/62760392/fluuter-failed-for-task-appmergedebugnativelibs-and-appmergedebugjavaresource
 
-> "firebase" is not recognized as a command but firebase-tools is already installed
+> 'firebase' is not recognized as an internal or external command,
+operable program or batch file.
+* Only follow this guide if you've already installed firebase tools using npm.
 
 1. run cmd as admin
 2. cd C:\users\yourusername\AppData\Roaming\npm
