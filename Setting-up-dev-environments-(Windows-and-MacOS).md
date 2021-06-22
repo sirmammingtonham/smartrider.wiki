@@ -6,6 +6,7 @@
 3. Install an Android emulator.
     - Open Android Studio then open **Tools** -> **AVD Manager** -> **Create Virtual Device**
     - We recommend choosing Pixel 3 and Android Pie/9.0
+    - For AMD CPUs: Enabled Virtualization in BIOS (required for emulator to run).
     - To enable hardware acceleration (not required but recommended)
         - For Intel CPUs: Enable Intel Virtualization Technology in BIOS
         - For AMD CPUs: Enable the Windows Hypervisor Platform in Windows Features
